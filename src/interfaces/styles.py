@@ -192,4 +192,4 @@ def inject_premium_styles():
     }
     </style>
     """
-    st.markdown(premium_css, unsafe_allow_value=True, unsafe_allow_html=True)
+    st.markdown(premium_css, unsafe_allow_html=True)
