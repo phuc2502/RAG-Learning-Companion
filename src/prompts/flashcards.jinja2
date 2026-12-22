@@ -1,0 +1,26 @@
+Bạn là một chuyên gia về phương pháp học tập chủ động thông qua thẻ nhớ (Active Recall Flashcards). Hãy phân tích đoạn văn bản dưới đây và tạo ra danh sách {{ num_flashcards }} thẻ nhớ học tập chất lượng cao.
+
+NỘI DUNG VĂN BẢN ĐỂ SOẠN THẺ NHỚ:
+"""
+{{ text }}
+"""
+
+---
+YÊU CẦU ĐỐI VỚI THẺ NHỚ:
+1. **Mặt trước (front)**: Là một câu hỏi ngắn gọn, định nghĩa, thuật ngữ cốt lõi cần giải thích hoặc một mệnh đề điền vào chỗ trống. Tránh câu hỏi quá dài.
+2. **Mặt sau (back)**: Là câu trả lời cực kỳ súc tích, dễ nhớ, làm nổi bật thông tin cốt lõi (tối đa 2-3 câu ngắn hoặc danh sách gạch đầu dòng).
+3. Đảm bảo thẻ nhớ bao phủ được các từ khóa chuyên ngành, nguyên lý quan trọng, số liệu chính xác từ văn bản.
+4. Ngôn ngữ: tiếng Việt.
+
+---
+ĐỊNH DẠNG ĐẦU RA BẮT BUỘC:
+Bạn PHẢI trả về kết quả là một chuỗi JSON hợp lệ, khớp CHÍNH XÁC với schema JSON dưới đây. Không bao gồm bất kỳ văn bản giải thích nào ngoài khối JSON.
+
+```json
+[
+  {
+    "front": "Thuật ngữ chuyên môn / Câu hỏi ngắn gọn để kích hoạt trí nhớ?",
+    "back": "Câu trả lời cô đọng, dễ học thuộc lòng và giải thích súc tích."
+  }
+]
+```

@@ -1,0 +1,34 @@
+Bạn là một chuyên gia khảo thí và xây dựng đề thi trắc nghiệm. Dựa vào nội dung văn bản dưới đây, hãy tạo ra danh sách {{ num_questions }} câu hỏi trắc nghiệm (Multiple Choice Questions - MCQ) chất lượng cao.
+
+NỘI DUNG VĂN BẢN ĐỂ SOẠN CÂU HỎI:
+"""
+{{ text }}
+"""
+
+---
+YÊU CẦU ĐỐI VỚI CÂU HỎI:
+1. Mỗi câu hỏi phải có độ khó khác nhau (từ nhận biết đến thông hiểu, vận dụng).
+2. Câu hỏi phải bám sát nội dung văn bản thực tế, tránh các câu hỏi quá mơ hồ hay mang tính đánh đố không cần thiết.
+3. Mỗi câu hỏi phải có đúng 4 phương án lựa chọn (A, B, C, D).
+4. Phải chỉ ra đáp án đúng (A, B, C hoặc D) và đưa ra lời GIẢI THÍCH CHI TIẾT tại sao đáp án đó đúng dựa trên văn bản.
+5. Ngôn ngữ câu hỏi: tiếng Việt.
+
+---
+ĐỊNH DẠNG ĐẦU RA BẮT BUỘC:
+Bạn PHẢI trả về kết quả là một chuỗi JSON hợp lệ, khớp CHÍNH XÁC với schema JSON dưới đây. Không bao gồm bất kỳ văn bản giải thích nào ngoài khối JSON.
+
+```json
+[
+  {
+    "question": "Nội dung câu hỏi trắc nghiệm là gì?",
+    "options": {
+      "A": "Lựa chọn A",
+      "B": "Lựa chọn B",
+      "C": "Lựa chọn C",
+      "D": "Lựa chọn D"
+    },
+    "correct_answer": "A",
+    "explanation": "Giải thích chi tiết tại sao đáp án A đúng và dựa trên thông tin nào trong bài."
+  }
+]
+```
